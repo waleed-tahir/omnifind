@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ OmniFind
+# OmniFind
 
 **Lightning-Fast Desktop File Search Engine for Windows**
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 **OmniFind** is an ultra-high performance desktop file search application engineered in Rust. By maintaining an in-memory sorted cache coupled with parallel Rayon scans and an atomic generation-counter search pipeline, OmniFind delivers query results in under **1 millisecond** across 1.4+ million indexed filesystem paths.
 
@@ -22,11 +22,11 @@ Unlike conventional file indexers that continuously churn disks and spike CPU us
 
 ---
 
-## ✨ Features
+## Features
 
-- **⚡ Instant Sub-Millisecond Search**: Queries 1,400,000+ files in memory in ~150–500 microseconds with zero keystroke lag.
-- **🔄 Live Filesystem Watcher**: Listens for kernel filesystem events across `C:\Users` and all non-system data drives (`D:\`, `E:\`, etc.) using `notify` v8, applying additions, renames, and recursive folder deletions in real time.
-- **🔍 Advanced Google Search Dorks**:
+- ** Instant Sub-Millisecond Search**: Queries 1,400,000+ files in memory in ~150–500 microseconds with zero keystroke lag.
+- ** Live Filesystem Watcher**: Listens for kernel filesystem events across `C:\Users` and all non-system data drives (`D:\`, `E:\`, etc.) using `notify` v8, applying additions, renames, and recursive folder deletions in real time.
+- ** Advanced Google Search Dorks**:
   - `ext:pdf`, `filetype:docx`, `ext:png,jpg`, `*.rs`, `.toml` (Extensions)
   - `name:report`, `filename:invoice`, `intitle:readme` (Filename only)
   - `path:finance`, `dir:projects`, `folder:rust` (Path substring)
@@ -34,15 +34,15 @@ Unlike conventional file indexers that continuously churn disks and spike CPU us
   - `-draft`, `-path:node_modules`, `-ext:tmp` (Exclusion / NOT)
   - `"quarterly report 2024"` (Exact phrase matching)
   - `cat OR dog`, `ext:png OR ext:jpg` (Boolean OR branching)
-- **📋 Windows Clipboard Integration**: Multi-select results with checkboxes and perform native Windows Shell Copy / Cut (`CF_HDROP`) directly into Windows Explorer.
-- **📁 Explorer Reveal**: Open any file's containing folder with the target file automatically selected and scrolled into view via native Windows `SHOpenFolderAndSelectItems` COM API.
-- **🎨 Windows 11 Fluent Light UI**: Built using `iced 0.12` and styled after modern Windows 11 Light Dashboard design language, powered by the pre-installed Windows `Segoe MDL2 Assets` UI kit.
-- **🛡️ 100% Non-Blocking Architecture**: Background indexing threads run at `THREAD_PRIORITY_BELOW_NORMAL` so Windows never flags the GUI as "Not Responding" even during multi-terabyte disk scans.
-- **💾 Dual Persistence Modes**: Seamlessly operates in `%LOCALAPPDATA%\OmniFind\omnifind_index.fst` or in Zero-Config Portable Mode via local `omnifind_index.fst`.
+- ** Windows Clipboard Integration**: Multi-select results with checkboxes and perform native Windows Shell Copy / Cut (`CF_HDROP`) directly into Windows Explorer.
+- ** Explorer Reveal**: Open any file's containing folder with the target file automatically selected and scrolled into view via native Windows `SHOpenFolderAndSelectItems` COM API.
+- ** Windows 11 Fluent Light UI**: Built using `iced 0.12` and styled after modern Windows 11 Light Dashboard design language, powered by the pre-installed Windows `Segoe MDL2 Assets` UI kit.
+- ** 100% Non-Blocking Architecture**: Background indexing threads run at `THREAD_PRIORITY_BELOW_NORMAL` so Windows never flags the GUI as "Not Responding" even during multi-terabyte disk scans.
+- ** Dual Persistence Modes**: Seamlessly operates in `%LOCALAPPDATA%\OmniFind\omnifind_index.fst` or in Zero-Config Portable Mode via local `omnifind_index.fst`.
 
 ---
 
-## 🔎 Search Syntax & Dorks Guide
+## Search Syntax & Dorks Guide
 
 OmniFind supports composable search filters that can be combined in any order:
 
@@ -65,7 +65,7 @@ project intitle:readme drive:d
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 flowchart TD
@@ -96,7 +96,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Building from Source
+## Building from Source
 
 ### Prerequisites
 - **Operating System**: Windows 10 or Windows 11 (64-bit)
@@ -124,6 +124,6 @@ target/release/omnifind.exe
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE) — authored by [Waleed Tahir](https://github.com/waleed-tahir).
